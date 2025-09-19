@@ -17,7 +17,6 @@ let words = [
 ];
 
 wordToGuess=words[Math.floor(Math.random()*words.length)].toLowerCase();
-console.log(wordToGuess);
 let numberOfLetters=wordToGuess.length;
 //message area to show lose or win
 let messageArea=document.querySelector(".message");
@@ -224,7 +223,7 @@ for (let i = 0; i < allInputs.length; i++) {
             break;
         }
     }
-    
+
 
     }
     }
